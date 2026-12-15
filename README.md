@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # FinSight AI
 
 FinSight AI is a local, AI-assisted financial modelling platform. It turns an annual-report PDF into structured financial intelligence, editable model inputs and formulas, and deterministic financial-statement outputs. The design separates semantic interpretation from calculation: a local LLM discovers company-specific financial relationships, while a Python reasoning engine evaluates formulas deterministically for transparent, reproducible results.
@@ -139,3 +140,7 @@ The standalone deterministic reasoning script requires complete source assumptio
 ```powershell
 python backend\test_financial_reasoning.py
 ```
+=======
+# FinSight-AI-Automated-Financial-Modelling-and-Reasoning
+FinSight AI is an intelligent financial modelling platform that converts company annual reports into structured financial statements using locally hosted LLMs and deterministic reasoning. It automates financial intelligence extraction, formula generation, assumption management, dependency resolution, and scenario analysis for financial modelling.
+>>>>>>> 25daab68196a06659651d313c4b3530a171c0353
