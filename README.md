@@ -1,0 +1,2 @@
+# FinSight-AI-Automated-Financial-Modelling-and-Reasoning
+FinSight AI is an intelligent financial modelling platform that converts company annual reports into structured financial statements using locally hosted LLMs and deterministic reasoning. It automates financial intelligence extraction, formula generation, assumption management, dependency resolution, and scenario analysis for financial modelling.
