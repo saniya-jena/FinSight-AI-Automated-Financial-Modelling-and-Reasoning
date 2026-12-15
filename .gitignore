@@ -1,11 +1,36 @@
+# Frontend dependencies and generated artifacts
 node_modules/
-build/
 dist/
+build/
 coverage/
-.DS_Store
-*.log
+.vite/
+.vite-temp/
+*.tsbuildinfo
+
+# Python environments, caches, and test artifacts
+.venv/
+venv/
+env/
 __pycache__/
 *.py[cod]
 .pytest_cache/
-.env*
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Local runtime scratch space
+backend/temp/
+
+# Local configuration and logs
+.env
+.env.local
+.env.*.local
 !.env.example
+*.log
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
