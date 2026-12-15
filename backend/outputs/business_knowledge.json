@@ -1,0 +1,48 @@
+{
+    "parameters": [
+        {
+            "parameter": "Revenue",
+            "description": "Revenue is recognized for the provision of freight and charter services for transportation of petroleum products, crude oil, dry-bulk, containers on ocean-going vessels. It also includes operation and maintenance of oil terminals, EPC services related to dredging, land reclamation, marine construction, material handling, manpower and equipment supply, rental of stores, warehouses, office space, and provision and supply of chemicals and other onshore oil and gas field services. Revenue is recognized based on the performance obligations fulfilled as per the terms of contracts with customers."
+        },
+        {
+            "parameter": "Total Operating Costs",
+            "description": "Total operating costs include direct costs related to the provision of freight and charter services, operation and maintenance of oil terminals, EPC services, material handling, manpower and equipment supply, rental of stores, warehouses, office space, and provision and supply of chemicals. These costs are recognized when incurred and are classified as either direct costs or general and administrative expenses."
+        },
+        {
+            "parameter": "CAPEX",
+            "description": "Capital expenditures (CAPEX) include the acquisition of long-term assets such as property, plant, and equipment, construction and development expenditures for new projects, and capital work in progress. These are recognized when the asset is acquired or constructed, and they represent additions to the company's fixed assets."
+        },
+        {
+            "parameter": "Capitalised Amount",
+            "description": "Capitalized amounts refer to qualifying expenditures that meet specific criteria for capitalization, such as borrowing costs directly attributable to the acquisition, construction, or production of a qualifying asset. These are recognized in the balance sheet as part of the related asset's cost and are measured based on the fair value at the time of capitalization."
+        },
+        {
+            "parameter": "Asset Disposals",
+            "description": "Asset disposals involve the derecognition of assets when they are sold or otherwise disposed of. The proceeds from disposal, along with any gains or losses arising from the transaction, are recognized in the income statement. Gains or losses are calculated based on the difference between the disposal proceeds and the carrying amount of the asset."
+        },
+        {
+            "parameter": "Debt Drawdown",
+            "description": "Debt drawdown refers to the utilization of borrowing facilities such as revolving credit facilities, term loans, and other financing arrangements. The amount drawn down is recognized as a liability in the balance sheet and represents the principal borrowed by the company."
+        },
+        {
+            "parameter": "Loan Amount",
+            "description": "The loan amount represents the principal balance of borrowings under various financing arrangements such as revolving credit facilities, term loans, and shareholder loans. These are classified as either current or non-current liabilities based on their maturity dates and are measured at amortized cost."
+        },
+        {
+            "parameter": "Interest Paid",
+            "description": "Interest paid includes finance costs related to borrowings under various financing arrangements such as revolving credit facilities, term loans, and shareholder loans. These costs are recognized in the income statement and are calculated based on the effective interest rate applied to the outstanding principal balance."
+        },
+        {
+            "parameter": "Dividends Paid",
+            "description": "Dividends paid represent distributions of earnings to shareholders. These are recognized as a reduction in retained earnings and are classified as financing activities in the cash flow statement. Dividend payments are based on the company's dividend policy and are influenced by its financial performance and capital structure."
+        },
+        {
+            "parameter": "Working Capital Changes",
+            "description": "Changes in working capital include variations in trade receivables, trade payables, inventories, other current assets, and other current liabilities. These changes affect the operating cash flow and are calculated as the difference between the opening and closing balances of these items."
+        },
+        {
+            "parameter": "Share Capital",
+            "description": "Share capital includes issued share capital, equity instruments such as treasury shares, and movements related to share issuances or buybacks. These are recognized in the equity section of the balance sheet and represent the company's ownership structure and financing activities."
+        }
+    ]
+}

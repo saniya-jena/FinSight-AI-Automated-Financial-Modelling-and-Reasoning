@@ -1,0 +1,44 @@
+
+======================================================================
+PARAMETER KNOWLEDGE
+======================================================================
+
+Parameter:
+Share Capital
+
+Business Knowledge:
+Share capital includes issued share capital, equity instruments such as treasury shares, and movements related to share issuances or buybacks. These are recognized in the equity section of the balance sheet and represent the company's ownership structure and financing activities.
+
+======================================================================
+INSTRUCTIONS
+======================================================================
+
+
+OUTPUT INSTRUCTIONS
+Return ONLY valid JSON. The JSON must strictly conform to the provided schema.
+
+{
+  "parameter": "Share Capital",
+  "formula": "...",
+  "variables_used": [
+    "..."
+  ]
+}
+Requirements:
+
+• Never generate no formula for any paramter. Each Paramter should strcitly have a formula.
+• formula must represent only the mathematical relationship required to determine the financial parameter.
+• The formula may consist of either:
+  - a single variable, or
+  - multiple variables combined using mathematical operators.
+• Do not include explanations, reasoning, markdown, comments, constants, numeric values,etc.
+• Use only mathematical operators and functions explicitly required by the ParameterKnowledge. Common operators include +, -, *, /, **, and parentheses (). Functions such as min(), max(), abs(), round(), or similar functions may be used only if they are explicitly supported by the ParameterKnowledge.
+
+You are a Financial Reasoning Engine.
+
+Your task is to analyze the provided ParameterKnowledge, which contains the semantic business understanding for one canonical financial parameter extracted from an annual financial report.
+Determine how this financial parameter should be computed by constructing its formula.
+Use only the information contained in the provided ParameterKnowledge.
+The formula should represent only the mathematical relationship required to determine the financial parameter.
+The variables_used field must contain every variable appearing in the formula and no additional variables.
+

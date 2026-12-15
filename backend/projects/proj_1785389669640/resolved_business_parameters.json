@@ -1,0 +1,46 @@
+{
+  "Revenue": {
+    "formula": "FreightServices + CharterServices + OilTerminalOperations + EPCServices + RentalIncome + ChemicalsAndOtherOnshoreServices",
+    "dependencies": []
+  },
+  "Total_Operating_Costs": {
+    "formula": "FreightCost + CharterServiceCost + OilTerminalOperationCost + OilTerminalMaintenanceCost + EPCCost + MaterialHandlingCost + ManPowerEquipmentSupplyCost + RentalStoreWarehouseOfficeCost + ChemicalProvisionSuppliesCost",
+    "dependencies": []
+  },
+  "CAPEX": {
+    "formula": "acquisition_of_long_term_assets + construction_and_development_expenditures",
+    "dependencies": []
+  },
+  "Capitalised_Amount": {
+    "formula": "Qualifying_Expenditure + Direct_Borrowing_Costs",
+    "dependencies": []
+  },
+  "Asset_Disposals": {
+    "formula": "Proceeds - CarryingAmount",
+    "dependencies": []
+  },
+  "Debt_Drawdown": {
+    "formula": "TotalLiabilitiesFromBorrowingArrangements",
+    "dependencies": []
+  },
+  "Loan_Amount": {
+    "formula": "R_revolver_principal + term_loans_principal + shares_loan_principal",
+    "dependencies": []
+  },
+  "Interest_Paid": {
+    "formula": "EffectiveInterestRate * OutstandingPrincipalBalance",
+    "dependencies": []
+  },
+  "Dividends_Paid": {
+    "formula": "BeginningRetainedEarnings + NetIncome - EndingRetainedEarnings",
+    "dependencies": []
+  },
+  "Working_Capital_Changes": {
+    "formula": "(Closing_Trade_Receivables - Opening_Trade_Receivables) + (Opening_Trade_Payables - Closing_Trade_Payables) + (Closing_Inventories - Opening_Inventories) + (Opening_Other_Current_Assets - Closing_Other_Current_Assets) + (Closing_Other_Current_Liabilities - Opening_Other_Current_Liabilities)",
+    "dependencies": []
+  },
+  "Share_Capital": {
+    "formula": "InitialIssuance+NewIssues-BuybackAmount",
+    "dependencies": []
+  }
+}

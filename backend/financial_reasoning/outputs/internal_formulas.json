@@ -1,0 +1,48 @@
+{
+    "formulas": [
+        {
+            "parameter": "Revenue",
+            "formula": "FreightServices + CharterServices + OilTerminalOperations + EPCServices + RentalIncome + ChemicalsAndOtherOnshoreServices"
+        },
+        {
+            "parameter": "Total_Operating_Costs",
+            "formula": "FreightCost + CharterServiceCost + OilTerminalOperationCost + OilTerminalMaintenanceCost + EPCCost + MaterialHandlingCost + ManPowerEquipmentSupplyCost + RentalStoreWarehouseOfficeCost + ChemicalProvisionSuppliesCost"
+        },
+        {
+            "parameter": "CAPEX",
+            "formula": "+(acquisition_of_long_term_assets + construction_and_development_expenditures)"
+        },
+        {
+            "parameter": "Capitalised_Amount",
+            "formula": "Qualifying_Expenditure + Direct_Borrowing_Costs"
+        },
+        {
+            "parameter": "Asset_Disposals",
+            "formula": "Proceeds - CarryingAmount"
+        },
+        {
+            "parameter": "Debt_Drawdown",
+            "formula": "TotalLiabilitiesFromBorrowingArrangements"
+        },
+        {
+            "parameter": "Loan_Amount",
+            "formula": "Sum(R_revolver_principal) + Sum(term_loans_principal) + Sum(shares_loan_principal)"
+        },
+        {
+            "parameter": "Interest_Paid",
+            "formula": "EffectiveInterestRate * OutstandingPrincipalBalance"
+        },
+        {
+            "parameter": "Dividends_Paid",
+            "formula": "BeginningRetainedEarnings + NetIncome - EndingRetainedEarnings"
+        },
+        {
+            "parameter": "Working_Capital_Changes",
+            "formula": "(Closing_Trade_Receivables - Opening_Trade_Receivables) + (Opening_Trade_Payables - Closing_Trade_Payables) + (Closing_Inventories - Opening_Inventories) + (Opening_Other_Current_Assets - Closing_Other_Current_Assets) + (Closing_Other_Current_Liabilities - Opening_Other_Current_Liabilities)"
+        },
+        {
+            "parameter": "Share_Capital",
+            "formula": "+InitialIssuance+NewIssues-BuybackAmount"
+        }
+    ]
+}

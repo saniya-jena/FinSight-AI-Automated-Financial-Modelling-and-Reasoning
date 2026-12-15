@@ -1,0 +1,6 @@
+{
+  "name": "Finance Engine",
+  "description": "Financial Intelligence Modeling Dashboard for PDF annual report analysis, parameters, and financial statements",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

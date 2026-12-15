@@ -1,0 +1,9 @@
+{
+  "parameter": "Share Capital",
+  "formula": "+InitialIssuance+NewIssues-BuybackAmount",
+  "variables_used": [
+    "InitialIssuance",
+    "NewIssues",
+    "BuybackAmount"
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "company": "ADNOC LS  Annual Report 2025  Eng",
+  "reporting_period": "2026",
+  "filename": "ADNOC_LS  Annual Report 2025  Eng.pdf",
+  "parameters": [
+    {
+      "parameter": "Revenue",
+      "status": "resolved",
+      "expression": "FreightServices + CharterServices + OilTerminalOperations + EPCServices + RentalIncome + ChemicalsAndOtherOnshoreServices",
+      "variables_used": [
+        "FreightServices",
+        "CharterServices",
+        "OilTerminalOperations",
+        "EPCServices",
+        "RentalIncome",
+        "ChemicalsAndOtherOnshoreServices"
+      ],
+      "report_variables": [
+        "Revenue"
+      ]
+    },
+    {
+      "parameter": "Total_Operating_Costs",
+      "status": "resolved",
+      "expression": "FreightCost + CharterServiceCost + OilTerminalOperationCost + OilTerminalMaintenanceCost + EPCCost + MaterialHandlingCost + ManPowerEquipmentSupplyCost + RentalStoreWarehouseOfficeCost + ChemicalProvisionSuppliesCost",
+      "variables_used": [
+        "FreightCost",
+        "CharterServiceCost",
+        "OilTerminalOperationCost",
+        "OilTerminalMaintenanceCost",
+        "EPCCost",
+        "MaterialHandlingCost",
+        "ManPowerEquipmentSupplyCost",
+        "RentalStoreWarehouseOfficeCost",
+        "ChemicalProvisionSuppliesCost"
+      ],
+      "report_variables": [
+        "Total_Operating_Costs"
+      ]
+    },
+    {
+      "parameter": "CAPEX",
+      "status": "resolved",
+      "expression": "acquisition_of_long_term_assets + construction_and_development_expenditures",
+      "variables_used": [
+        "acquisition_of_long_term_assets",
+        "construction_and_development_expenditures"
+      ],
+      "report_variables": [
+        "CAPEX"
+      ]
+    },
+    {
+      "parameter": "Capitalised_Amount",
+      "status": "resolved",
+      "expression": "Qualifying_Expenditure + Direct_Borrowing_Costs",
+      "variables_used": [
+        "Qualifying_Expenditure",
+        "Direct_Borrowing_Costs"
+      ],
+      "report_variables": [
+        "Capitalised_Amount"
+      ]
+    },
+    {
+      "parameter": "Asset_Disposals",
+      "status": "resolved",
+      "expression": "Proceeds - CarryingAmount",
+      "variables_used": [
+        "Proceeds",
+        "CarryingAmount"
+      ],
+      "report_variables": [
+        "Asset_Disposals"
+      ]
+    },
+    {
+      "parameter": "Debt_Drawdown",
+      "status": "resolved",
+      "expression": "TotalLiabilitiesFromBorrowingArrangements",
+      "variables_used": [
+        "TotalLiabilitiesFromBorrowingArrangements"
+      ],
+      "report_variables": [
+        "Debt_Drawdown"
+      ]
+    },
+    {
+      "parameter": "Loan_Amount",
+      "status": "resolved",
+      "expression": "R_revolver_principal + term_loans_principal + shares_loan_principal",
+      "variables_used": [
+        "R_revolver_principal",
+        "term_loans_principal",
+        "shares_loan_principal"
+      ],
+      "report_variables": [
+        "Loan_Amount"
+      ]
+    },
+    {
+      "parameter": "Interest_Paid",
+      "status": "resolved",
+      "expression": "EffectiveInterestRate * OutstandingPrincipalBalance",
+      "variables_used": [
+        "EffectiveInterestRate",
+        "OutstandingPrincipalBalance"
+      ],
+      "report_variables": [
+        "Interest_Paid"
+      ]
+    },
+    {
+      "parameter": "Dividends_Paid",
+      "status": "resolved",
+      "expression": "BeginningRetainedEarnings + NetIncome - EndingRetainedEarnings",
+      "variables_used": [
+        "BeginningRetainedEarnings",
+        "NetIncome",
+        "EndingRetainedEarnings"
+      ],
+      "report_variables": [
+        "Dividends_Paid"
+      ]
+    },
+    {
+      "parameter": "Working_Capital_Changes",
+      "status": "resolved",
+      "expression": "(Closing_Trade_Receivables - Opening_Trade_Receivables) + (Opening_Trade_Payables - Closing_Trade_Payables) + (Closing_Inventories - Opening_Inventories) + (Opening_Other_Current_Assets - Closing_Other_Current_Assets) + (Closing_Other_Current_Liabilities - Opening_Other_Current_Liabilities)",
+      "variables_used": [
+        "Closing_Trade_Receivables",
+        "Opening_Trade_Receivables",
+        "Opening_Trade_Payables",
+        "Closing_Trade_Payables",
+        "Closing_Inventories",
+        "Opening_Inventories",
+        "Opening_Other_Current_Assets",
+        "Closing_Other_Current_Assets",
+        "Closing_Other_Current_Liabilities",
+        "Opening_Other_Current_Liabilities"
+      ],
+      "report_variables": [
+        "Working_Capital_Changes"
+      ]
+    },
+    {
+      "parameter": "Share_Capital",
+      "status": "resolved",
+      "expression": "InitialIssuance+NewIssues-BuybackAmount",
+      "variables_used": [
+        "InitialIssuance",
+        "NewIssues",
+        "BuybackAmount"
+      ],
+      "report_variables": [
+        "Share_Capital"
+      ]
+    }
+  ]
+}

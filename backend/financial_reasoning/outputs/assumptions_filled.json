@@ -1,0 +1,264 @@
+{
+    "assumptions": [
+        {
+            "name": "Corporate_Tax_Rate",
+            "value": null
+        },
+        {
+            "name": "MAT_Rate",
+            "value": null
+        },
+        {
+            "name": "Book_Profit",
+            "value": null
+        },
+        {
+            "name": "Unabsorbed_Depreciation_BF",
+            "value": null
+        },
+        {
+            "name": "Brought_Forward_Business_Loss",
+            "value": null
+        },
+        {
+            "name": "Opening_MAT_Credit",
+            "value": null
+        },
+        {
+            "name": "Salvage_Value",
+            "value": null
+        },
+        {
+            "name": "Equity_Injection",
+            "value": null
+        },
+        {
+            "name": "First_FY",
+            "value": null
+        },
+        {
+            "name": "Last_FY",
+            "value": null
+        },
+        {
+            "name": "Construction_End_FY",
+            "value": null
+        },
+        {
+            "name": "Capitalisation_FY",
+            "value": null
+        },
+        {
+            "name": "Opening_CWIP",
+            "value": null
+        },
+        {
+            "name": "Opening_Gross_Block",
+            "value": null
+        },
+        {
+            "name": "Opening_Accumulated_Depreciation",
+            "value": null
+        },
+        {
+            "name": "Opening_Loan_Balance",
+            "value": null
+        },
+        {
+            "name": "Opening_Cash",
+            "value": null
+        },
+        {
+            "name": "Opening_Retained_Earnings",
+            "value": null
+        },
+        {
+            "name": "Asset_Life",
+            "value": null
+        },
+        {
+            "name": "Interest_Rate",
+            "value": null
+        },
+        {
+            "name": "Repayment_Period",
+            "value": null
+        },
+        {
+            "name": "IDC_Treatment",
+            "value": null
+        },
+        {
+            "name": "BeginningRetainedEarnings",
+            "value": null
+        },
+        {
+            "name": "BuybackAmount",
+            "value": null
+        },
+        {
+            "name": "CarryingAmount",
+            "value": null
+        },
+        {
+            "name": "CharterServiceCost",
+            "value": null
+        },
+        {
+            "name": "CharterServices",
+            "value": null
+        },
+        {
+            "name": "ChemicalProvisionSuppliesCost",
+            "value": null
+        },
+        {
+            "name": "ChemicalsAndOtherOnshoreServices",
+            "value": null
+        },
+        {
+            "name": "Closing_Inventories",
+            "value": null
+        },
+        {
+            "name": "Closing_Other_Current_Assets",
+            "value": null
+        },
+        {
+            "name": "Closing_Other_Current_Liabilities",
+            "value": null
+        },
+        {
+            "name": "Closing_Trade_Payables",
+            "value": null
+        },
+        {
+            "name": "Closing_Trade_Receivables",
+            "value": null
+        },
+        {
+            "name": "Direct_Borrowing_Costs",
+            "value": null
+        },
+        {
+            "name": "EPCCost",
+            "value": null
+        },
+        {
+            "name": "EPCServices",
+            "value": null
+        },
+        {
+            "name": "EffectiveInterestRate",
+            "value": null
+        },
+        {
+            "name": "EndingRetainedEarnings",
+            "value": null
+        },
+        {
+            "name": "FreightCost",
+            "value": null
+        },
+        {
+            "name": "FreightServices",
+            "value": null
+        },
+        {
+            "name": "InitialIssuance",
+            "value": null
+        },
+        {
+            "name": "ManPowerEquipmentSupplyCost",
+            "value": null
+        },
+        {
+            "name": "MaterialHandlingCost",
+            "value": null
+        },
+        {
+            "name": "NetIncome",
+            "value": null
+        },
+        {
+            "name": "NewIssues",
+            "value": null
+        },
+        {
+            "name": "OilTerminalMaintenanceCost",
+            "value": null
+        },
+        {
+            "name": "OilTerminalOperationCost",
+            "value": null
+        },
+        {
+            "name": "OilTerminalOperations",
+            "value": null
+        },
+        {
+            "name": "Opening_Inventories",
+            "value": null
+        },
+        {
+            "name": "Opening_Other_Current_Assets",
+            "value": null
+        },
+        {
+            "name": "Opening_Other_Current_Liabilities",
+            "value": null
+        },
+        {
+            "name": "Opening_Trade_Payables",
+            "value": null
+        },
+        {
+            "name": "Opening_Trade_Receivables",
+            "value": null
+        },
+        {
+            "name": "OutstandingPrincipalBalance",
+            "value": null
+        },
+        {
+            "name": "Proceeds",
+            "value": null
+        },
+        {
+            "name": "Qualifying_Expenditure",
+            "value": null
+        },
+        {
+            "name": "R_revolver_principal",
+            "value": null
+        },
+        {
+            "name": "RentalIncome",
+            "value": null
+        },
+        {
+            "name": "RentalStoreWarehouseOfficeCost",
+            "value": null
+        },
+        {
+            "name": "TotalLiabilitiesFromBorrowingArrangements",
+            "value": null
+        },
+        {
+            "name": "acquisition_of_long_term_assets",
+            "value": null
+        },
+        {
+            "name": "construction_and_development_expenditures",
+            "value": null
+        },
+        {
+            "name": "shares_loan_principal",
+            "value": null
+        },
+        {
+            "name": "term_loans_principal",
+            "value": null
+        }
+    ]
+}

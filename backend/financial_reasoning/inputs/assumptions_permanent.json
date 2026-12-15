@@ -1,0 +1,92 @@
+{
+  "assumptions": [
+    {
+      "name": "Corporate_Tax_Rate",
+      "value": null
+    },
+    {
+      "name": "MAT_Rate",
+      "value": null
+    },
+    {
+      "name": "Book_Profit",
+      "value": null
+    },
+    {
+      "name": "Unabsorbed_Depreciation_BF",
+      "value": null
+    },
+    {
+      "name": "Brought_Forward_Business_Loss",
+      "value": null
+    },
+    {
+      "name": "Opening_MAT_Credit",
+      "value": null
+    },
+    {
+      "name": "Salvage_Value",
+      "value": null
+    },
+    {
+      "name": "Equity_Injection",
+      "value": null
+    },
+    {
+      "name": "First_FY",
+      "value": null
+    },
+    {
+      "name": "Last_FY",
+      "value": null
+    },
+    {
+      "name": "Construction_End_FY",
+      "value": null
+    },
+    {
+      "name": "Capitalisation_FY",
+      "value": null
+    },
+    {
+      "name": "Opening_CWIP",
+      "value": null
+    },
+    {
+      "name": "Opening_Gross_Block",
+      "value": null
+    },
+    {
+      "name": "Opening_Accumulated_Depreciation",
+      "value": null
+    },
+    {
+      "name": "Opening_Loan_Balance",
+      "value": null
+    },
+    {
+      "name": "Opening_Cash",
+      "value": null
+    },
+    {
+      "name": "Opening_Retained_Earnings",
+      "value": null
+    },
+    {
+      "name": "Asset_Life",
+      "value": null
+    },
+    {
+      "name": "Interest_Rate",
+      "value": null
+    },
+    {
+      "name": "Repayment_Period",
+      "value": null
+    },
+    {
+      "name": "IDC_Treatment",
+      "value": null
+    }
+  ]
+}

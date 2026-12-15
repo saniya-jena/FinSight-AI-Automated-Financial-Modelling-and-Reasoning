@@ -1,0 +1,522 @@
+{
+  "Corporate_Tax_Rate": {
+    "key": "Corporate_Tax_Rate",
+    "name": "Corporate Tax Rate",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "MAT_Rate": {
+    "key": "MAT_Rate",
+    "name": "MAT Rate",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Book_Profit": {
+    "key": "Book_Profit",
+    "name": "Book Profit",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Unabsorbed_Depreciation_BF": {
+    "key": "Unabsorbed_Depreciation_BF",
+    "name": "Unabsorbed Depreciation BF",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Brought_Forward_Business_Loss": {
+    "key": "Brought_Forward_Business_Loss",
+    "name": "Brought Forward Business Loss",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_MAT_Credit": {
+    "key": "Opening_MAT_Credit",
+    "name": "Opening MAT Credit",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Salvage_Value": {
+    "key": "Salvage_Value",
+    "name": "Salvage Value",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Equity_Injection": {
+    "key": "Equity_Injection",
+    "name": "Equity Injection",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "First_FY": {
+    "key": "First_FY",
+    "name": "First FY",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Last_FY": {
+    "key": "Last_FY",
+    "name": "Last FY",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Construction_End_FY": {
+    "key": "Construction_End_FY",
+    "name": "Construction End FY",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Capitalisation_FY": {
+    "key": "Capitalisation_FY",
+    "name": "Capitalisation FY",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_CWIP": {
+    "key": "Opening_CWIP",
+    "name": "Opening CWIP",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Gross_Block": {
+    "key": "Opening_Gross_Block",
+    "name": "Opening Gross Block",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Accumulated_Depreciation": {
+    "key": "Opening_Accumulated_Depreciation",
+    "name": "Opening Accumulated Depreciation",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Loan_Balance": {
+    "key": "Opening_Loan_Balance",
+    "name": "Opening Loan Balance",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Cash": {
+    "key": "Opening_Cash",
+    "name": "Opening Cash",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Retained_Earnings": {
+    "key": "Opening_Retained_Earnings",
+    "name": "Opening Retained Earnings",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Asset_Life": {
+    "key": "Asset_Life",
+    "name": "Asset Life",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Interest_Rate": {
+    "key": "Interest_Rate",
+    "name": "Interest Rate",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Repayment_Period": {
+    "key": "Repayment_Period",
+    "name": "Repayment Period",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "IDC_Treatment": {
+    "key": "IDC_Treatment",
+    "name": "IDC Treatment",
+    "value": 10,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "FreightServices": {
+    "key": "FreightServices",
+    "name": "FreightServices",
+    "value": 2050,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "CharterServices": {
+    "key": "CharterServices",
+    "name": "CharterServices",
+    "value": 1250,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "OilTerminalOperations": {
+    "key": "OilTerminalOperations",
+    "name": "OilTerminalOperations",
+    "value": 540,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "EPCServices": {
+    "key": "EPCServices",
+    "name": "EPCServices",
+    "value": 520,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "RentalIncome": {
+    "key": "RentalIncome",
+    "name": "RentalIncome",
+    "value": 310,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "ChemicalsAndOtherOnshoreServices": {
+    "key": "ChemicalsAndOtherOnshoreServices",
+    "name": "ChemicalsAndOtherOnshoreServices",
+    "value": 346,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "FreightCost": {
+    "key": "FreightCost",
+    "name": "FreightCost",
+    "value": 1640,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "CharterServiceCost": {
+    "key": "CharterServiceCost",
+    "name": "CharterServiceCost",
+    "value": 980,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "OilTerminalOperationCost": {
+    "key": "OilTerminalOperationCost",
+    "name": "OilTerminalOperationCost",
+    "value": 420,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "OilTerminalMaintenanceCost": {
+    "key": "OilTerminalMaintenanceCost",
+    "name": "OilTerminalMaintenanceCost",
+    "value": 145,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "EPCCost": {
+    "key": "EPCCost",
+    "name": "EPCCost",
+    "value": 470,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "MaterialHandlingCost": {
+    "key": "MaterialHandlingCost",
+    "name": "MaterialHandlingCost",
+    "value": 78,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "ManPowerEquipmentSupplyCost": {
+    "key": "ManPowerEquipmentSupplyCost",
+    "name": "ManPowerEquipmentSupplyCost",
+    "value": 82,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "RentalStoreWarehouseOfficeCost": {
+    "key": "RentalStoreWarehouseOfficeCost",
+    "name": "RentalStoreWarehouseOfficeCost",
+    "value": 52,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "ChemicalProvisionSuppliesCost": {
+    "key": "ChemicalProvisionSuppliesCost",
+    "name": "ChemicalProvisionSuppliesCost",
+    "value": 41,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "acquisition_of_long_term_assets": {
+    "key": "acquisition_of_long_term_assets",
+    "name": "acquisition of long term assets",
+    "value": 1980,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "construction_and_development_expenditures": {
+    "key": "construction_and_development_expenditures",
+    "name": "construction and development expenditures",
+    "value": 860,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Qualifying_Expenditure": {
+    "key": "Qualifying_Expenditure",
+    "name": "Qualifying Expenditure",
+    "value": 720,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Direct_Borrowing_Costs": {
+    "key": "Direct_Borrowing_Costs",
+    "name": "Direct Borrowing Costs",
+    "value": 22,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Proceeds": {
+    "key": "Proceeds",
+    "name": "Proceeds",
+    "value": 145,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "CarryingAmount": {
+    "key": "CarryingAmount",
+    "name": "CarryingAmount",
+    "value": 132,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "TotalLiabilitiesFromBorrowingArrangements": {
+    "key": "TotalLiabilitiesFromBorrowingArrangements",
+    "name": "TotalLiabilitiesFromBorrowingArrangements",
+    "value": 1665,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "R_revolver_principal": {
+    "key": "R_revolver_principal",
+    "name": "R revolver principal",
+    "value": 5,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "term_loans_principal": {
+    "key": "term_loans_principal",
+    "name": "term loans principal",
+    "value": 950,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "shares_loan_principal": {
+    "key": "shares_loan_principal",
+    "name": "shares loan principal",
+    "value": 315,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "EffectiveInterestRate": {
+    "key": "EffectiveInterestRate",
+    "name": "EffectiveInterestRate",
+    "value": 5,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "OutstandingPrincipalBalance": {
+    "key": "OutstandingPrincipalBalance",
+    "name": "OutstandingPrincipalBalance",
+    "value": 400,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "BeginningRetainedEarnings": {
+    "key": "BeginningRetainedEarnings",
+    "name": "BeginningRetainedEarnings",
+    "value": 2850,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "NetIncome": {
+    "key": "NetIncome",
+    "name": "NetIncome",
+    "value": 863,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "EndingRetainedEarnings": {
+    "key": "EndingRetainedEarnings",
+    "name": "EndingRetainedEarnings",
+    "value": 3443,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Closing_Trade_Receivables": {
+    "key": "Closing_Trade_Receivables",
+    "name": "Closing Trade Receivables",
+    "value": 1180,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Opening_Trade_Receivables": {
+    "key": "Opening_Trade_Receivables",
+    "name": "Opening Trade Receivables",
+    "value": 1105,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Opening_Trade_Payables": {
+    "key": "Opening_Trade_Payables",
+    "name": "Opening Trade Payables",
+    "value": 889,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Closing_Trade_Payables": {
+    "key": "Closing_Trade_Payables",
+    "name": "Closing Trade Payables",
+    "value": 908,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Closing_Inventories": {
+    "key": "Closing_Inventories",
+    "name": "Closing Inventories",
+    "value": 268,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Opening_Inventories": {
+    "key": "Opening_Inventories",
+    "name": "Opening Inventories",
+    "value": 241,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Opening_Other_Current_Assets": {
+    "key": "Opening_Other_Current_Assets",
+    "name": "Opening Other Current Assets",
+    "value": 355,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Closing_Other_Current_Assets": {
+    "key": "Closing_Other_Current_Assets",
+    "name": "Closing Other Current Assets",
+    "value": 380,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Closing_Other_Current_Liabilities": {
+    "key": "Closing_Other_Current_Liabilities",
+    "name": "Closing Other Current Liabilities",
+    "value": 615,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "Opening_Other_Current_Liabilities": {
+    "key": "Opening_Other_Current_Liabilities",
+    "name": "Opening Other Current Liabilities",
+    "value": 562,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "InitialIssuance": {
+    "key": "InitialIssuance",
+    "name": "InitialIssuance",
+    "value": 1,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "NewIssues": {
+    "key": "NewIssues",
+    "name": "NewIssues",
+    "value": 1290,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  },
+  "BuybackAmount": {
+    "key": "BuybackAmount",
+    "name": "BuybackAmount",
+    "value": 1,
+    "unit": "",
+    "tag": "Custom",
+    "isPermanent": false
+  }
+}

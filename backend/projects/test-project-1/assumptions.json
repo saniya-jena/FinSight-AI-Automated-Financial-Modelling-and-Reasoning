@@ -1,0 +1,178 @@
+{
+  "Corporate_Tax_Rate": {
+    "key": "Corporate_Tax_Rate",
+    "name": "Corporate Tax Rate",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "MAT_Rate": {
+    "key": "MAT_Rate",
+    "name": "MAT Rate",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Book_Profit": {
+    "key": "Book_Profit",
+    "name": "Book Profit",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Unabsorbed_Depreciation_BF": {
+    "key": "Unabsorbed_Depreciation_BF",
+    "name": "Unabsorbed Depreciation BF",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Brought_Forward_Business_Loss": {
+    "key": "Brought_Forward_Business_Loss",
+    "name": "Brought Forward Business Loss",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_MAT_Credit": {
+    "key": "Opening_MAT_Credit",
+    "name": "Opening MAT Credit",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Salvage_Value": {
+    "key": "Salvage_Value",
+    "name": "Salvage Value",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Equity_Injection": {
+    "key": "Equity_Injection",
+    "name": "Equity Injection",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "First_FY": {
+    "key": "First_FY",
+    "name": "First FY",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Last_FY": {
+    "key": "Last_FY",
+    "name": "Last FY",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Construction_End_FY": {
+    "key": "Construction_End_FY",
+    "name": "Construction End FY",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Capitalisation_FY": {
+    "key": "Capitalisation_FY",
+    "name": "Capitalisation FY",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_CWIP": {
+    "key": "Opening_CWIP",
+    "name": "Opening CWIP",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Gross_Block": {
+    "key": "Opening_Gross_Block",
+    "name": "Opening Gross Block",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Accumulated_Depreciation": {
+    "key": "Opening_Accumulated_Depreciation",
+    "name": "Opening Accumulated Depreciation",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Loan_Balance": {
+    "key": "Opening_Loan_Balance",
+    "name": "Opening Loan Balance",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Cash": {
+    "key": "Opening_Cash",
+    "name": "Opening Cash",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Opening_Retained_Earnings": {
+    "key": "Opening_Retained_Earnings",
+    "name": "Opening Retained Earnings",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Asset_Life": {
+    "key": "Asset_Life",
+    "name": "Asset Life",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Interest_Rate": {
+    "key": "Interest_Rate",
+    "name": "Interest Rate",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "Repayment_Period": {
+    "key": "Repayment_Period",
+    "name": "Repayment Period",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  },
+  "IDC_Treatment": {
+    "key": "IDC_Treatment",
+    "name": "IDC Treatment",
+    "value": null,
+    "unit": "",
+    "tag": "Permanent",
+    "isPermanent": true
+  }
+}

@@ -1,0 +1,152 @@
+{
+    "parameters": [
+        {
+            "parameter": "EBITDA",
+            "formula": "Revenue - Total_Operating_Costs"
+        },
+        {
+            "parameter": "EBITDA_Margin",
+            "formula": "EBITDA / Revenue if Revenue != 0 else 0"
+        },
+        {
+            "parameter": "Gross_Block",
+            "formula": "Opening_Gross_Block + Capitalised_Amount + CAPEX - Asset_Disposals"
+        },
+        {
+            "parameter": "Depreciation",
+            "formula": "(Gross_Block * (1 - Salvage_Value)) / Asset_Life if Asset_Life != 0 else 0"
+        },
+        {
+            "parameter": "EBIT",
+            "formula": "EBITDA - Depreciation"
+        },
+        {
+            "parameter": "Interest_Expense",
+            "formula": "Interest_Paid"
+        },
+        {
+            "parameter": "PBT",
+            "formula": "EBIT - Interest_Expense"
+        },
+        {
+            "parameter": "Normal_Tax",
+            "formula": "(PBT - Unabsorbed_Depreciation_BF - Brought_Forward_Business_Loss) * Corporate_Tax_Rate"
+        },
+        {
+            "parameter": "MAT",
+            "formula": "Book_Profit * MAT_Rate"
+        },
+        {
+            "parameter": "Tax_Payable",
+            "formula": "max(Normal_Tax, MAT)"
+        },
+        {
+            "parameter": "Tax",
+            "formula": "Tax_Payable"
+        },
+        {
+            "parameter": "Tax_Paid",
+            "formula": "Tax_Payable"
+        },
+        {
+            "parameter": "PAT",
+            "formula": "PBT - Tax"
+        },
+        {
+            "parameter": "PAT_Margin",
+            "formula": "PAT / Revenue if Revenue != 0 else 0"
+        },
+        {
+            "parameter": "Accumulated_Depreciation",
+            "formula": "Opening_Accumulated_Depreciation + Depreciation"
+        },
+        {
+            "parameter": "Net_Block_Fixed_Assets",
+            "formula": "Gross_Block - Accumulated_Depreciation"
+        },
+        {
+            "parameter": "CWIP",
+            "formula": "Opening_CWIP + CAPEX - Capitalised_Amount"
+        },
+        {
+            "parameter": "MAT_Credit_Created",
+            "formula": "max(MAT - Normal_Tax, 0)"
+        },
+        {
+            "parameter": "MAT_Credit_Utilised",
+            "formula": "min(Opening_MAT_Credit, max(Normal_Tax - MAT, 0))"
+        },
+        {
+            "parameter": "MAT_Credit_Asset",
+            "formula": "Opening_MAT_Credit + MAT_Credit_Created - MAT_Credit_Utilised"
+        },
+        {
+            "parameter": "MAT_Credit_Asset_Closing",
+            "formula": "MAT_Credit_Asset"
+        },
+        {
+            "parameter": "Principal_Repayment",
+            "formula": "Loan_Amount / Repayment_Period if Repayment_Period != 0 else 0"
+        },
+        {
+            "parameter": "Net_CFO",
+            "formula": "PAT + Depreciation - Working_Capital_Changes"
+        },
+        {
+            "parameter": "Net_CFI",
+            "formula": "-CAPEX + Asset_Disposals"
+        },
+        {
+            "parameter": "Net_CFF",
+            "formula": "Equity_Injection + Debt_Drawdown - Principal_Repayment - Interest_Paid - Dividends_Paid"
+        },
+        {
+            "parameter": "Net_Change_in_Cash",
+            "formula": "Net_CFO + Net_CFI + Net_CFF"
+        },
+        {
+            "parameter": "Closing_Cash",
+            "formula": "Opening_Cash + Net_Change_in_Cash"
+        },
+        {
+            "parameter": "Cash_Equivalents",
+            "formula": "Closing_Cash"
+        },
+        {
+            "parameter": "Retained_Earnings",
+            "formula": "Opening_Retained_Earnings + PAT - Dividends_Paid"
+        },
+        {
+            "parameter": "Total_Equity",
+            "formula": "Share_Capital + Retained_Earnings"
+        },
+        {
+            "parameter": "Current_Portion_of_Debt",
+            "formula": "Principal_Repayment"
+        },
+        {
+            "parameter": "Long_Term_Debt",
+            "formula": "Opening_Loan_Balance + Debt_Drawdown - Principal_Repayment - Current_Portion_of_Debt"
+        },
+        {
+            "parameter": "Total_Assets",
+            "formula": "Net_Block_Fixed_Assets + CWIP + Cash_Equivalents + MAT_Credit_Asset"
+        },
+        {
+            "parameter": "Total_Liabilities_Equity",
+            "formula": "Total_Equity + Long_Term_Debt + Current_Portion_of_Debt"
+        },
+        {
+            "parameter": "Unabsorbed_Depreciation_Pool",
+            "formula": "Unabsorbed_Depreciation_BF + Depreciation"
+        },
+        {
+            "parameter": "Business_Loss_Pool",
+            "formula": "Brought_Forward_Business_Loss + min(PBT, 0)"
+        },
+        {
+            "parameter": "MAT_Year_Flag",
+            "formula": "MAT > Normal_Tax"
+        }
+    ]
+}

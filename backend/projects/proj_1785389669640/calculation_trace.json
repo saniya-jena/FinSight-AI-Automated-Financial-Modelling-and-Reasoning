@@ -1,0 +1,1351 @@
+{
+  "internal_formulas": [
+    {
+      "parameter": "Revenue",
+      "formula": "FreightServices + CharterServices + OilTerminalOperations + EPCServices + RentalIncome + ChemicalsAndOtherOnshoreServices",
+      "dependencies": [
+        {
+          "name": "CharterServices",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "ChemicalsAndOtherOnshoreServices",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "EPCServices",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "FreightServices",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "OilTerminalOperations",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "RentalIncome",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "CharterServices": 1250,
+        "ChemicalsAndOtherOnshoreServices": 346,
+        "EPCServices": 520,
+        "FreightServices": 2050,
+        "OilTerminalOperations": 540,
+        "RentalIncome": 310
+      },
+      "status": "calculated",
+      "result": 5016,
+      "stored": true
+    },
+    {
+      "parameter": "Total_Operating_Costs",
+      "formula": "FreightCost + CharterServiceCost + OilTerminalOperationCost + OilTerminalMaintenanceCost + EPCCost + MaterialHandlingCost + ManPowerEquipmentSupplyCost + RentalStoreWarehouseOfficeCost + ChemicalProvisionSuppliesCost",
+      "dependencies": [
+        {
+          "name": "CharterServiceCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "ChemicalProvisionSuppliesCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "EPCCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "FreightCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "ManPowerEquipmentSupplyCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "MaterialHandlingCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "OilTerminalMaintenanceCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "OilTerminalOperationCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "RentalStoreWarehouseOfficeCost",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "CharterServiceCost": 980,
+        "ChemicalProvisionSuppliesCost": 41,
+        "EPCCost": 470,
+        "FreightCost": 1640,
+        "ManPowerEquipmentSupplyCost": 82,
+        "MaterialHandlingCost": 78,
+        "OilTerminalMaintenanceCost": 145,
+        "OilTerminalOperationCost": 420,
+        "RentalStoreWarehouseOfficeCost": 52
+      },
+      "status": "calculated",
+      "result": 3908,
+      "stored": true
+    },
+    {
+      "parameter": "CAPEX",
+      "formula": "acquisition_of_long_term_assets + construction_and_development_expenditures",
+      "dependencies": [
+        {
+          "name": "acquisition_of_long_term_assets",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "construction_and_development_expenditures",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "acquisition_of_long_term_assets": 1980,
+        "construction_and_development_expenditures": 860
+      },
+      "status": "calculated",
+      "result": 2840,
+      "stored": true
+    },
+    {
+      "parameter": "Capitalised_Amount",
+      "formula": "Qualifying_Expenditure + Direct_Borrowing_Costs",
+      "dependencies": [
+        {
+          "name": "Direct_Borrowing_Costs",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Qualifying_Expenditure",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "Direct_Borrowing_Costs": 22,
+        "Qualifying_Expenditure": 720
+      },
+      "status": "calculated",
+      "result": 742,
+      "stored": true
+    },
+    {
+      "parameter": "Asset_Disposals",
+      "formula": "Proceeds - CarryingAmount",
+      "dependencies": [
+        {
+          "name": "CarryingAmount",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Proceeds",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "CarryingAmount": 132,
+        "Proceeds": 145
+      },
+      "status": "calculated",
+      "result": 13,
+      "stored": true
+    },
+    {
+      "parameter": "Debt_Drawdown",
+      "formula": "TotalLiabilitiesFromBorrowingArrangements",
+      "dependencies": [
+        {
+          "name": "TotalLiabilitiesFromBorrowingArrangements",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "TotalLiabilitiesFromBorrowingArrangements": 1665
+      },
+      "status": "calculated",
+      "result": 1665,
+      "stored": true
+    },
+    {
+      "parameter": "Loan_Amount",
+      "formula": "R_revolver_principal + term_loans_principal + shares_loan_principal",
+      "dependencies": [
+        {
+          "name": "R_revolver_principal",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "shares_loan_principal",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "term_loans_principal",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "R_revolver_principal": 5,
+        "shares_loan_principal": 315,
+        "term_loans_principal": 950
+      },
+      "status": "calculated",
+      "result": 1270,
+      "stored": true
+    },
+    {
+      "parameter": "Interest_Paid",
+      "formula": "EffectiveInterestRate * OutstandingPrincipalBalance",
+      "dependencies": [
+        {
+          "name": "EffectiveInterestRate",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "OutstandingPrincipalBalance",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "EffectiveInterestRate": 5,
+        "OutstandingPrincipalBalance": 400
+      },
+      "status": "calculated",
+      "result": 2000,
+      "stored": true
+    },
+    {
+      "parameter": "Dividends_Paid",
+      "formula": "BeginningRetainedEarnings + NetIncome - EndingRetainedEarnings",
+      "dependencies": [
+        {
+          "name": "BeginningRetainedEarnings",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "EndingRetainedEarnings",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "NetIncome",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "BeginningRetainedEarnings": 2850,
+        "EndingRetainedEarnings": 3443,
+        "NetIncome": 863
+      },
+      "status": "calculated",
+      "result": 270,
+      "stored": true
+    },
+    {
+      "parameter": "Working_Capital_Changes",
+      "formula": "(Closing_Trade_Receivables - Opening_Trade_Receivables) + (Opening_Trade_Payables - Closing_Trade_Payables) + (Closing_Inventories - Opening_Inventories) + (Opening_Other_Current_Assets - Closing_Other_Current_Assets) + (Closing_Other_Current_Liabilities - Opening_Other_Current_Liabilities)",
+      "dependencies": [
+        {
+          "name": "Closing_Inventories",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Closing_Other_Current_Assets",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Closing_Other_Current_Liabilities",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Closing_Trade_Payables",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Closing_Trade_Receivables",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Opening_Inventories",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Opening_Other_Current_Assets",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Opening_Other_Current_Liabilities",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Opening_Trade_Payables",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "Opening_Trade_Receivables",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "Closing_Inventories": 268,
+        "Closing_Other_Current_Assets": 380,
+        "Closing_Other_Current_Liabilities": 615,
+        "Closing_Trade_Payables": 908,
+        "Closing_Trade_Receivables": 1180,
+        "Opening_Inventories": 241,
+        "Opening_Other_Current_Assets": 355,
+        "Opening_Other_Current_Liabilities": 562,
+        "Opening_Trade_Payables": 889,
+        "Opening_Trade_Receivables": 1105
+      },
+      "status": "calculated",
+      "result": 111,
+      "stored": true
+    },
+    {
+      "parameter": "Share_Capital",
+      "formula": "InitialIssuance+NewIssues-BuybackAmount",
+      "dependencies": [
+        {
+          "name": "BuybackAmount",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "InitialIssuance",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        },
+        {
+          "name": "NewIssues",
+          "available": true,
+          "source": "assumption or earlier internal formula"
+        }
+      ],
+      "resolved_values": {
+        "BuybackAmount": 1,
+        "InitialIssuance": 1,
+        "NewIssues": 1290
+      },
+      "status": "calculated",
+      "result": 1290,
+      "stored": true
+    }
+  ],
+  "financial_statement_formulas": [
+    {
+      "stage": 2,
+      "parameter": "EBITDA",
+      "formula": "Revenue - Total_Operating_Costs",
+      "dependencies": [
+        {
+          "name": "Revenue",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Total_Operating_Costs",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Revenue": 5016,
+        "Total_Operating_Costs": 3908
+      },
+      "status": "calculated",
+      "result": 1108,
+      "stored": true
+    },
+    {
+      "stage": 2,
+      "parameter": "EBITDA_Margin",
+      "formula": "Revenue != 0 ? EBITDA / Revenue : 0",
+      "dependencies": [
+        {
+          "name": "EBITDA",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Revenue",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "EBITDA": 1108,
+        "Revenue": 5016
+      },
+      "status": "calculated",
+      "result": 0.22089314194577353,
+      "stored": true
+    },
+    {
+      "stage": 2,
+      "parameter": "Gross_Block",
+      "formula": "Opening_Gross_Block + Capitalised_Amount + CAPEX - Asset_Disposals",
+      "dependencies": [
+        {
+          "name": "Asset_Disposals",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "CAPEX",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Capitalised_Amount",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_Gross_Block",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Asset_Disposals": 13,
+        "CAPEX": 2840,
+        "Capitalised_Amount": 742,
+        "Opening_Gross_Block": 10
+      },
+      "status": "calculated",
+      "result": 3579,
+      "stored": true
+    },
+    {
+      "stage": 2,
+      "parameter": "Interest_Expense",
+      "formula": "Interest_Paid",
+      "dependencies": [
+        {
+          "name": "Interest_Paid",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Interest_Paid": 2000
+      },
+      "status": "calculated",
+      "result": 2000,
+      "stored": true
+    },
+    {
+      "stage": 2,
+      "parameter": "CWIP",
+      "formula": "Opening_CWIP + CAPEX - Capitalised_Amount",
+      "dependencies": [
+        {
+          "name": "CAPEX",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Capitalised_Amount",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_CWIP",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "CAPEX": 2840,
+        "Capitalised_Amount": 742,
+        "Opening_CWIP": 10
+      },
+      "status": "calculated",
+      "result": 2108,
+      "stored": true
+    },
+    {
+      "stage": 2,
+      "parameter": "Principal_Repayment",
+      "formula": "Loan_Amount / Repayment_Period if Repayment_Period != 0 else 0",
+      "dependencies": [
+        {
+          "name": "Loan_Amount",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Repayment_Period",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Loan_Amount": 1270,
+        "Repayment_Period": 10
+      },
+      "status": "calculated",
+      "result": 127.0,
+      "stored": true
+    },
+    {
+      "stage": 3,
+      "parameter": "Depreciation",
+      "formula": "Asset_Life != 0 ? (Gross_Block * (1 - Salvage_Value)) / Asset_Life : 0",
+      "dependencies": [
+        {
+          "name": "Asset_Life",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Gross_Block",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Salvage_Value",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Asset_Life": 10,
+        "Gross_Block": 3579,
+        "Salvage_Value": 10
+      },
+      "status": "calculated",
+      "result": -3221.1,
+      "stored": true
+    },
+    {
+      "stage": 3,
+      "parameter": "EBIT",
+      "formula": "EBITDA - Depreciation",
+      "dependencies": [
+        {
+          "name": "Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "EBITDA",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Depreciation": -3221.1,
+        "EBITDA": 1108
+      },
+      "status": "calculated",
+      "result": 4329.1,
+      "stored": true
+    },
+    {
+      "stage": 3,
+      "parameter": "Accumulated_Depreciation",
+      "formula": "Opening_Accumulated_Depreciation + Depreciation",
+      "dependencies": [
+        {
+          "name": "Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_Accumulated_Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Depreciation": -3221.1,
+        "Opening_Accumulated_Depreciation": 10
+      },
+      "status": "calculated",
+      "result": -3211.1,
+      "stored": true
+    },
+    {
+      "stage": 3,
+      "parameter": "Current_Portion_of_Debt",
+      "formula": "Principal_Repayment",
+      "dependencies": [
+        {
+          "name": "Principal_Repayment",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Principal_Repayment": 127.0
+      },
+      "status": "calculated",
+      "result": 127.0,
+      "stored": true
+    },
+    {
+      "stage": 4,
+      "parameter": "PBT",
+      "formula": "EBIT - Interest_Expense",
+      "dependencies": [
+        {
+          "name": "EBIT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Interest_Expense",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "EBIT": 4329.1,
+        "Interest_Expense": 2000
+      },
+      "status": "calculated",
+      "result": 2329.1000000000004,
+      "stored": true
+    },
+    {
+      "stage": 4,
+      "parameter": "Net_Block_Fixed_Assets",
+      "formula": "Gross_Block - Accumulated_Depreciation",
+      "dependencies": [
+        {
+          "name": "Accumulated_Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Gross_Block",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Accumulated_Depreciation": -3211.1,
+        "Gross_Block": 3579
+      },
+      "status": "calculated",
+      "result": 6790.1,
+      "stored": true
+    },
+    {
+      "stage": 4,
+      "parameter": "Long_Term_Debt",
+      "formula": "Opening_Loan_Balance + Debt_Drawdown - Principal_Repayment - Current_Portion_of_Debt",
+      "dependencies": [
+        {
+          "name": "Current_Portion_of_Debt",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Debt_Drawdown",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_Loan_Balance",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Principal_Repayment",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Current_Portion_of_Debt": 127.0,
+        "Debt_Drawdown": 1665,
+        "Opening_Loan_Balance": 10,
+        "Principal_Repayment": 127.0
+      },
+      "status": "calculated",
+      "result": 1421.0,
+      "stored": true
+    },
+    {
+      "stage": 4,
+      "parameter": "Unabsorbed_Depreciation_Pool",
+      "formula": "Unabsorbed_Depreciation_BF + Depreciation",
+      "dependencies": [
+        {
+          "name": "Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Unabsorbed_Depreciation_BF",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Depreciation": -3221.1,
+        "Unabsorbed_Depreciation_BF": 10
+      },
+      "status": "calculated",
+      "result": -3211.1,
+      "stored": true
+    },
+    {
+      "stage": 5,
+      "parameter": "Normal_Tax",
+      "formula": "(PBT - Unabsorbed_Depreciation_BF - Brought_Forward_Business_Loss) * Corporate_Tax_Rate",
+      "dependencies": [
+        {
+          "name": "Brought_Forward_Business_Loss",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Corporate_Tax_Rate",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "PBT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Unabsorbed_Depreciation_BF",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Brought_Forward_Business_Loss": 10,
+        "Corporate_Tax_Rate": 10,
+        "PBT": 2329.1000000000004,
+        "Unabsorbed_Depreciation_BF": 10
+      },
+      "status": "calculated",
+      "result": 23091.000000000004,
+      "stored": true
+    },
+    {
+      "stage": 5,
+      "parameter": "MAT",
+      "formula": "Book_Profit * MAT_Rate",
+      "dependencies": [
+        {
+          "name": "Book_Profit",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "MAT_Rate",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Book_Profit": 10,
+        "MAT_Rate": 10
+      },
+      "status": "calculated",
+      "result": 100,
+      "stored": true
+    },
+    {
+      "stage": 5,
+      "parameter": "Business_Loss_Pool",
+      "formula": "Brought_Forward_Business_Loss + min(PBT, 0)",
+      "dependencies": [
+        {
+          "name": "Brought_Forward_Business_Loss",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "PBT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Brought_Forward_Business_Loss": 10,
+        "PBT": 2329.1000000000004
+      },
+      "status": "calculated",
+      "result": 10,
+      "stored": true
+    },
+    {
+      "stage": 6,
+      "parameter": "Tax_Payable",
+      "formula": "max(Normal_Tax, MAT)",
+      "dependencies": [
+        {
+          "name": "MAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Normal_Tax",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT": 100,
+        "Normal_Tax": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": 23091.000000000004,
+      "stored": true
+    },
+    {
+      "stage": 6,
+      "parameter": "MAT_Credit_Created",
+      "formula": "max(MAT - Normal_Tax, 0)",
+      "dependencies": [
+        {
+          "name": "MAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Normal_Tax",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT": 100,
+        "Normal_Tax": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": 0,
+      "stored": true
+    },
+    {
+      "stage": 6,
+      "parameter": "MAT_Credit_Utilised",
+      "formula": "min(Opening_MAT_Credit, max(Normal_Tax - MAT, 0))",
+      "dependencies": [
+        {
+          "name": "MAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Normal_Tax",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_MAT_Credit",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT": 100,
+        "Normal_Tax": 23091.000000000004,
+        "Opening_MAT_Credit": 10
+      },
+      "status": "calculated",
+      "result": 10,
+      "stored": true
+    },
+    {
+      "stage": 6,
+      "parameter": "MAT_Year_Flag",
+      "formula": "MAT > Normal_Tax",
+      "dependencies": [
+        {
+          "name": "MAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Normal_Tax",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT": 100,
+        "Normal_Tax": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": false,
+      "stored": true
+    },
+    {
+      "stage": 7,
+      "parameter": "Tax",
+      "formula": "Tax_Payable",
+      "dependencies": [
+        {
+          "name": "Tax_Payable",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Tax_Payable": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": 23091.000000000004,
+      "stored": true
+    },
+    {
+      "stage": 7,
+      "parameter": "Tax_Paid",
+      "formula": "Tax_Payable",
+      "dependencies": [
+        {
+          "name": "Tax_Payable",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Tax_Payable": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": 23091.000000000004,
+      "stored": true
+    },
+    {
+      "stage": 7,
+      "parameter": "PAT",
+      "formula": "PBT - Tax",
+      "dependencies": [
+        {
+          "name": "PBT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Tax",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "PBT": 2329.1000000000004,
+        "Tax": 23091.000000000004
+      },
+      "status": "calculated",
+      "result": -20761.9,
+      "stored": true
+    },
+    {
+      "stage": 7,
+      "parameter": "MAT_Credit_Asset",
+      "formula": "Opening_MAT_Credit + MAT_Credit_Created - MAT_Credit_Utilised",
+      "dependencies": [
+        {
+          "name": "MAT_Credit_Created",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "MAT_Credit_Utilised",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_MAT_Credit",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT_Credit_Created": 0,
+        "MAT_Credit_Utilised": 10,
+        "Opening_MAT_Credit": 10
+      },
+      "status": "calculated",
+      "result": 0,
+      "stored": true
+    },
+    {
+      "stage": 7,
+      "parameter": "MAT_Credit_Asset_Closing",
+      "formula": "MAT_Credit_Asset",
+      "dependencies": [
+        {
+          "name": "MAT_Credit_Asset",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "MAT_Credit_Asset": 0
+      },
+      "status": "calculated",
+      "result": 0,
+      "stored": true
+    },
+    {
+      "stage": 8,
+      "parameter": "Net_CFO",
+      "formula": "PAT + Depreciation - Working_Capital_Changes",
+      "dependencies": [
+        {
+          "name": "Depreciation",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "PAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Working_Capital_Changes",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Depreciation": -3221.1,
+        "PAT": -20761.9,
+        "Working_Capital_Changes": 111
+      },
+      "status": "calculated",
+      "result": -24094.0,
+      "stored": true
+    },
+    {
+      "stage": 8,
+      "parameter": "Net_CFI",
+      "formula": "-CAPEX + Asset_Disposals",
+      "dependencies": [
+        {
+          "name": "Asset_Disposals",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "CAPEX",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Asset_Disposals": 13,
+        "CAPEX": 2840
+      },
+      "status": "calculated",
+      "result": -2827,
+      "stored": true
+    },
+    {
+      "stage": 8,
+      "parameter": "Net_CFF",
+      "formula": "Equity_Injection + Debt_Drawdown - Principal_Repayment - Interest_Paid - Dividends_Paid",
+      "dependencies": [
+        {
+          "name": "Debt_Drawdown",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Dividends_Paid",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Equity_Injection",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Interest_Paid",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Principal_Repayment",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Debt_Drawdown": 1665,
+        "Dividends_Paid": 270,
+        "Equity_Injection": 10,
+        "Interest_Paid": 2000,
+        "Principal_Repayment": 127.0
+      },
+      "status": "calculated",
+      "result": -722.0,
+      "stored": true
+    },
+    {
+      "stage": 9,
+      "parameter": "Net_Change_in_Cash",
+      "formula": "Net_CFO + Net_CFI + Net_CFF",
+      "dependencies": [
+        {
+          "name": "Net_CFF",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Net_CFI",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Net_CFO",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Net_CFF": -722.0,
+        "Net_CFI": -2827,
+        "Net_CFO": -24094.0
+      },
+      "status": "calculated",
+      "result": -27643.0,
+      "stored": true
+    },
+    {
+      "stage": 9,
+      "parameter": "Closing_Cash",
+      "formula": "Opening_Cash + Net_Change_in_Cash",
+      "dependencies": [
+        {
+          "name": "Net_Change_in_Cash",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_Cash",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Net_Change_in_Cash": -27643.0,
+        "Opening_Cash": 10
+      },
+      "status": "calculated",
+      "result": -27633.0,
+      "stored": true
+    },
+    {
+      "stage": 9,
+      "parameter": "Cash_Equivalents",
+      "formula": "Closing_Cash",
+      "dependencies": [
+        {
+          "name": "Closing_Cash",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Closing_Cash": -27633.0
+      },
+      "status": "calculated",
+      "result": -27633.0,
+      "stored": true
+    },
+    {
+      "stage": 10,
+      "parameter": "Retained_Earnings",
+      "formula": "Opening_Retained_Earnings + PAT - Dividends_Paid",
+      "dependencies": [
+        {
+          "name": "Dividends_Paid",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Opening_Retained_Earnings",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "PAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Dividends_Paid": 270,
+        "Opening_Retained_Earnings": 10,
+        "PAT": -20761.9
+      },
+      "status": "calculated",
+      "result": -21021.9,
+      "stored": true
+    },
+    {
+      "stage": 10,
+      "parameter": "Total_Equity",
+      "formula": "Share_Capital + Retained_Earnings",
+      "dependencies": [
+        {
+          "name": "Retained_Earnings",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Share_Capital",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Retained_Earnings": -21021.9,
+        "Share_Capital": 1290
+      },
+      "status": "calculated",
+      "result": -19731.9,
+      "stored": true
+    },
+    {
+      "stage": 11,
+      "parameter": "Total_Assets",
+      "formula": "Net_Block_Fixed_Assets + CWIP + Cash_Equivalents + MAT_Credit_Asset",
+      "dependencies": [
+        {
+          "name": "CWIP",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Cash_Equivalents",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "MAT_Credit_Asset",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Net_Block_Fixed_Assets",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "CWIP": 2108,
+        "Cash_Equivalents": -27633.0,
+        "MAT_Credit_Asset": 0,
+        "Net_Block_Fixed_Assets": 6790.1
+      },
+      "status": "calculated",
+      "result": -18734.9,
+      "stored": true
+    },
+    {
+      "stage": 11,
+      "parameter": "Total_Liabilities_Equity",
+      "formula": "Total_Equity + Long_Term_Debt + Current_Portion_of_Debt",
+      "dependencies": [
+        {
+          "name": "Current_Portion_of_Debt",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Long_Term_Debt",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Total_Equity",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "Current_Portion_of_Debt": 127.0,
+        "Long_Term_Debt": 1421.0,
+        "Total_Equity": -19731.9
+      },
+      "status": "calculated",
+      "result": -18183.9,
+      "stored": true
+    },
+    {
+      "stage": 12,
+      "parameter": "PAT_Margin",
+      "formula": "PAT / Revenue if Revenue != 0 else 0",
+      "dependencies": [
+        {
+          "name": "PAT",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        },
+        {
+          "name": "Revenue",
+          "available": true,
+          "source": "assumption, internal formula, or earlier financial-statement formula"
+        }
+      ],
+      "resolved_values": {
+        "PAT": -20761.9,
+        "Revenue": 5016
+      },
+      "status": "calculated",
+      "result": -4.139134768740032,
+      "stored": true
+    }
+  ]
+}
